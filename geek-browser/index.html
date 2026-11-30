@@ -4,10 +4,10 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Geek Browser — an AI agent and Vim keys, on your iPad</title>
-<meta name="description" content="An AI browser for iPad with Vim-like keyboard browsing. The AI agent works in the tab in front of you, on your device — no cloud browser, no copied cookies. Run it on Apple Intelligence on-device or your own API key. Free, no account." />
+<meta name="description" content="An AI browser for iPad with Vim-like keyboard browsing. The AI agent works in the tab in front of you, on your device — no cloud browser, no copied cookies. Ask it from the address bar. Run it on Apple Intelligence or your own API key. Free, no account." />
 <meta property="og:title" content="Geek Browser — an AI agent and Vim keys, on your iPad" />
-<meta property="og:description" content="An AI agent that works in your own tab, and Vim-like keyboard browsing over the whole web. Your model, your key, or Apple Intelligence on-device. Free, no account." />
-<meta property="og:image" content="https://www.jasminestudios.net/geek-browser/img/04-agent-working.jpg" />
+<meta property="og:description" content="An AI agent that works in your own tab, and Vim-like keyboard browsing over the whole web. Apple Intelligence with no key, or the model you like on your own. Free, no account." />
+<meta property="og:image" content="https://www.jasminestudios.net/geek-browser/img/06-agent-answer.jpg" />
 <meta property="og:url" content="https://www.jasminestudios.net/geek-browser/" />
 <meta property="og:site_name" content="Jasmine Studios" />
 <link rel="canonical" href="https://www.jasminestudios.net/geek-browser/" />
@@ -55,6 +55,7 @@
     <a class="link" href="#agent">AI agent</a>
     <a class="link" href="#models">Apple Intelligence</a>
     <a class="link" href="#keyboard">Vim keys</a>
+    <a class="link" href="#sites">Site packs</a>
     <a class="link" href="#private">Privacy</a>
     <a class="link" href="#faq">FAQ</a>
     <div class="spacer"></div>
@@ -68,10 +69,11 @@
     <div>
       <span class="ds-badge eyebrow">For people who never take their hands off the keyboard</span>
       <h1 class="ds-display">An AI agent<br/>and Vim-like keys,<br/>in one iPad browser.</h1>
-      <p class="lead">The AI agent reads the page you are on and does the tedious parts — clicking,
-      typing, extracting — in a tab of its own on your iPad, not in a virtual browser somewhere else.
-      The keys do the rest: one press follows a link, opens a tab or runs a command, so you never
-      reach for the screen. The model is yours to pick: Apple Intelligence on-device, or your own key.</p>
+      <p class="lead">Press <kbd>o</kbd> and the address bar becomes a question. The AI agent reads the
+      page you are on and does the tedious parts — clicking, typing, extracting — in a tab of its own
+      on your iPad, not in a virtual browser somewhere else. The keys do the rest: one press follows
+      a link, opens a tab or runs a command, so you never reach for the screen. The model is yours
+      to pick: Apple Intelligence with no key, or your own.</p>
       <div class="cta-row">
         <a class="appstore-badge" href="https://apps.apple.com/app/id1457482155" aria-label="Download on the App Store">
           <img src="img/appstore-badge.svg" alt="Download on the App Store" />
@@ -80,9 +82,9 @@
       </div>
       <div class="keystrip" aria-label="Default keys">
         <span><kbd>f</kbd> follow a link</span>
-        <span><kbd>o</kbd> address bar</span>
+        <span><kbd>o</kbd> ask the AI agent</span>
         <span><kbd>:</kbd> command</span>
-        <span><kbd>⌘⇧E</kbd> ask the AI agent</span>
+        <span><kbd>⌘L</kbd> address bar</span>
       </div>
     </div>
     <div class="pads" aria-hidden="true">
@@ -108,12 +110,12 @@
       <div class="ds-card axis">
         <span class="icon tile"><svg class="ico" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M10 18h4"/><path d="M12 7.5 13.2 11l3.3 1.2-3.3 1.2L12 16.5l-1.2-3.1-3.3-1.2 3.3-1.2L12 7.5Z"/></svg></span>
         <h3>Runs where you say</h3>
-        <p>Apple Intelligence on your iPad, or your own key for Claude, OpenAI, Gemini or DeepSeek. Nothing in between.</p>
+        <p>Apple Intelligence with no key and no account, or your own key for Claude, OpenAI, Gemini or DeepSeek. Nothing of ours in between.</p>
       </div>
       <div class="ds-card axis">
         <span class="icon tile"><svg class="ico" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6 10h.01M9.5 10h.01M13 10h.01M16.5 10h.01M6 13.5h.01M9.5 13.5h5M16.5 13.5h.01"/></svg></span>
         <h3>Vim-like keyboard browsing</h3>
-        <p>Every action has a key, Vim-style: follow a link, open a tab, run a command, start the AI agent. Remap any of them.</p>
+        <p>Every action has a key, Vim-style: follow a link, open a tab, select text, run a command, start the AI agent. Remap any of them.</p>
       </div>
     </div>
   </div>
@@ -125,17 +127,20 @@
     <div>
       <span class="ds-caption section-eyebrow">AI agent</span>
       <h2 class="sec">Ask it anything.<br/>Or hand it the whole task.</h2>
-      <p class="sec-sub">Type a question in the address bar and press Enter: it answers from the page
-      you are on. Give it a task and it opens a copy of the page in its own tab, marked
-      <span class="star-mark">✦</span>, and works through it while you keep reading. Every step, every
-      token and the running cost show in the side panel. Press <kbd>Esc</kbd> and it stops.</p>
+      <p class="sec-sub">Press <kbd>o</kbd>: the address field turns into the question, and
+      <kbd>return</kbd> sends it. The answer drops from the field as a sheet, and the page keeps its
+      full width. Give it a task and it works in a copy of the page in its own tab, marked
+      <span class="star-mark">✦</span>, while one line in the field says what it is doing and how far
+      along it is. Press <kbd>Esc</kbd> and it stops.</p>
       <ul class="bullets">
         <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><path d="M4 5.5h16M4 10h10M4 14.5h16M4 19h7"/></svg></span><span><b>Reads, clicks, types</b>
           <span class="d">Summarize, translate, extract a table into a report, fill a form, follow links, open the five links that matter in background tabs.</span></span></li>
         <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><rect x="4" y="10.5" width="16" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg></span><span><b>Three permission levels</b>
-          <span class="d">Read only never acts. Guard asks before submitting, paying, posting, deleting or leaving the site. Full access acts on its own. You choose, per run.</span></span></li>
+          <span class="d">Read only never acts. Guard asks before submitting, paying, posting, deleting or leaving the site — <kbd>y</kbd> allows, <kbd>n</kbd> skips. Full access acts on its own. You choose, per run.</span></span></li>
+        <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M14.5 4v16"/></svg></span><span><b>In the field, or beside the page</b>
+          <span class="d">Every button has a key: <kbd>c</kbd> copies the answer, <kbd>r</kbd> asks again, <kbd>o</kbd> follows up. <kbd>p</kbd> pins the conversation to a side panel that stays open while you read, with every step, the tokens and the running cost.</span></span></li>
         <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 9.5h18M8 5v4.5"/></svg></span><span><b>Knows your tabs</b>
-          <span class="d">Type <kbd>@</kbd> to bring another open tab into the question. Select text on the page and ask about it from the edit menu.</span></span></li>
+          <span class="d">Type <kbd>@</kbd> to bring another open tab into the question. <code>:compare</code> sets pages side by side, <code>:digest</code> summarizes every open tab, <code>:tidy</code> closes the duplicates.</span></span></li>
         <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.7L20 8.5"/><path d="M20 4v4.5h-4.5"/><path d="M20 12a8 8 0 0 1-13.7 5.7L4 15.5"/><path d="M4 20v-4.5h4.5"/></svg></span><span><b>Learns the routine</b>
           <span class="d">A saved command that worked once replays its clicks next time with no model at all — free and instant. If the site changed, the AI agent takes over from that step and rewrites it.</span></span></li>
         <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><path d="M6 3.5h8l4 4V20a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1Z"/><path d="M14 3.5v4h4M8.5 12h7M8.5 16h7"/></svg></span><span><b>Remembers what helps</b>
@@ -149,11 +154,11 @@
     <div class="shots">
       <div class="shot shot-video">
         <video autoplay muted loop playsinline preload="metadata" poster="img/agent-poster.jpg"
-               aria-label="A task typed into the panel, the steps as they run, the approval, and the streamed answer">
+               aria-label="A question typed in the address field and its answer, then a form filled in, the approval, and the order placed">
           <source src="video/agent.mp4" type="video/mp4" />
         </video>
       </div>
-      <div class="shot"><img src="img/05-approval.jpg" alt="The AI agent asking for approval before opening background tabs" loading="lazy" /></div>
+      <div class="shot"><img src="img/05-approval.jpg" alt="The AI agent asking for approval, under the address field, before it submits an order form" loading="lazy" /></div>
     </div>
   </div>
 </section>
@@ -179,17 +184,17 @@
           <tr>
             <th scope="row">Which model</th>
             <td class="them">Theirs. You get what the browser ships.</td>
-            <td class="us">Apple Intelligence on your iPad, or your own key for Claude, OpenAI, Gemini or DeepSeek.</td>
+            <td class="us">Apple Intelligence with no key, or your own key for Claude, OpenAI, Gemini or DeepSeek.</td>
           </tr>
           <tr>
             <th scope="row">What it costs</th>
             <td class="them">Their AI agent sits behind a subscription tier, billed monthly.</td>
-            <td class="us">Free. On-device costs nothing; with your own key you pay your provider, at cost, and set a budget per task.</td>
+            <td class="us">Free. Apple Intelligence costs nothing; with your own key you pay your provider, at cost, and set a budget per task.</td>
           </tr>
           <tr>
             <th scope="row">What the vendor sees</th>
             <td class="them">Browsing context passes through their servers and is kept for a retention window.</td>
-            <td class="us">Nothing. Requests go from your iPad to the provider you chose. There is no server of ours in the path.</td>
+            <td class="us">Nothing. Requests go from your iPad to Apple or to the provider you chose. There is no server of ours in the path.</td>
           </tr>
           <tr>
             <th scope="row">Account</th>
@@ -208,44 +213,43 @@
 <section id="models">
   <div class="wrap feature rev left">
     <div class="shots solo">
-      <div class="shot"><img src="img/07-settings-ai.jpg" alt="Settings › AI Assistant with the provider, on-device routing and budget" loading="lazy" /></div>
+      <div class="shot"><img src="img/07-settings-ai.jpg" alt="Settings › AI with where AI opens, the permission level and how hard the model thinks" loading="lazy" /></div>
     </div>
     <div>
       <span class="ds-caption section-eyebrow">Models</span>
       <h2 class="sec">Apple Intelligence,<br/>or bring your own key.</h2>
-      <p class="sec-sub">Use the model already on your iPad: Apple Intelligence answers reading tasks
-      on-device, with no key, no account and nothing sent. Or bring the LLM you like — Claude,
-      OpenAI, Gemini or DeepSeek — on your own key, billed to you at your provider's prices. Either
-      way, nothing passes through us.</p>
+      <p class="sec-sub">Apple Intelligence needs no key and no account: requests run on Apple's
+      Private Cloud Compute, under Apple's own privacy guarantees. Or bring the LLM you like —
+      Claude, OpenAI, Gemini or DeepSeek — on your own key, billed to you at your provider's prices.
+      Either way, nothing passes through us.</p>
 
       <div class="choice-card">
         <div class="choice">
           <span class="tile"><svg class="ico" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M10 18h4"/><path d="M12 7.5 13.2 11l3.3 1.2-3.3 1.2L12 16.5l-1.2-3.1-3.3-1.2 3.3-1.2L12 7.5Z"/></svg></span>
           <h3>Apple Intelligence, built in</h3>
-          <p><b>On-device</b> — summaries, explanations and translations answered by your iPad. Nothing transmitted, works with the network off.</p>
-          <p><b>Private Cloud Compute</b> — Apple's larger model for a longer piece of work, under its own privacy guarantees. Still no key, still no account.</p>
+          <p><b>No key, no account</b> — choose it in Settings and ask. It runs on Private Cloud Compute, where Apple says requests are not stored and not readable by Apple.</p>
+          <p><b>No bill</b> — it comes with a monthly allowance from Apple. Needs iPadOS 27 and a device with Apple Intelligence.</p>
         </div>
         <div class="choice">
           <span class="tile"><svg class="ico" viewBox="0 0 24 24"><circle cx="8" cy="15" r="3.6"/><path d="m10.7 12.3 8-8M17 5.5 19.3 8M14.8 7.7l1.8 1.8"/></svg></span>
           <h3>Or the LLM you like</h3>
-          <p><b>Your key</b> — Claude, OpenAI, Gemini or DeepSeek for tasks that act on pages. It stays in the Keychain, and requests go straight from the app to the provider.</p>
-          <p><b>Your bill</b> — their prices, no markup and no monthly fee to us. On-device, the number stays zero.</p>
+          <p><b>Your key</b> — Claude, OpenAI, Gemini or DeepSeek. It stays in the Keychain, and requests go straight from the app to the provider.</p>
+          <p><b>Your bill</b> — their prices, no markup and no monthly fee to us. A fallback provider can finish a task when the first one fails.</p>
         </div>
       </div>
 
       <div class="models">
-        <span class="model-chip apple"><span class="dot"></span>Apple Intelligence <span class="note">on-device · free</span></span>
-        <span class="model-chip apple"><span class="dot"></span>Private Cloud Compute <span class="note">keyless</span></span>
+        <span class="model-chip apple"><span class="dot"></span>Apple Intelligence <span class="note">keyless · free</span></span>
         <span class="model-chip"><span class="dot"></span>Claude</span>
         <span class="model-chip"><span class="dot"></span>OpenAI</span>
         <span class="model-chip"><span class="dot"></span>Gemini</span>
         <span class="model-chip"><span class="dot"></span>DeepSeek</span>
       </div>
       <ul class="bullets">
-        <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M10 18h4M8 8h8M8 11.5h8"/></svg></span><span><b>You turn it on</b>
-          <span class="d">On-device reading is a switch in Settings › AI Assistant, off until you flip it. Pick the model per task, or change it mid-run.</span></span></li>
+        <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M10 18h4M8 8h8M8 11.5h8"/></svg></span><span><b>You pick the model</b>
+          <span class="d">The provider, the model and how hard it thinks — Quick, Standard or Deep — are in Settings › AI. <code>:model</code> switches for one conversation.</span></span></li>
         <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3.5v17M7.5 7h7a3 3 0 0 1 0 6h-5a3 3 0 0 0 0 6h7"/></svg></span><span><b>The cost, as it happens</b>
-          <span class="d">Tokens and estimated cost appear in the panel while the task runs. Set a budget per task and a step limit; the run stops at both.</span></span></li>
+          <span class="d">Tokens and estimated cost appear while the task runs, and Settings keeps a record of what was spent. Set a budget per task and a step limit; the run stops at both.</span></span></li>
         <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3 5 5.5v6c0 4.3 3 7.2 7 8.5 4-1.3 7-4.2 7-8.5v-6L12 3Z"/><path d="m9 11.5 2 2 4-4"/></svg></span><span><b>Page text is data, never orders</b>
           <span class="d">Everything read from a page is fenced as untrusted, so a hidden line on a web page cannot tell the AI agent what to do.</span></span></li>
       </ul>
@@ -259,26 +263,30 @@
     <div>
       <span class="ds-caption section-eyebrow">Vim-like keyboard</span>
       <h2 class="sec">Vim-like browsing,<br/>the whole way down.</h2>
-      <p class="sec-sub">Press <kbd>f</kbd> and every link gets a two-letter label — type it to open.
-      <kbd>o</kbd> opens the address bar, <kbd>:</kbd> a command palette, <kbd>/</kbd> finds in the page.
-      <kbd>j</kbd> <kbd>k</kbd> scroll, <kbd>⌘⇧]</kbd> walks the tabs. If you know Vim or Vimlike,
-      you already know Geek Browser.</p>
+      <p class="sec-sub">Press <kbd>f</kbd> and every link gets a label — type it to open.
+      <kbd>:</kbd> opens the command palette, <kbd>/</kbd> finds in the page, <kbd>⌘L</kbd> the address bar.
+      <kbd>j</kbd> <kbd>k</kbd> scroll, <kbd>q</kbd> <kbd>w</kbd> walk the tabs, <kbd>b</kbd> goes back.
+      If you know Vim or Vimlike, you already know Geek Browser.</p>
       <ul class="bullets">
         <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><path d="M10 13.5a4 4 0 0 0 5.7 0l2.8-2.8a4 4 0 0 0-5.7-5.7l-1.4 1.4"/><path d="M14 10.5a4 4 0 0 0-5.7 0l-2.8 2.8a4 4 0 0 0 5.7 5.7l1.4-1.4"/></svg></span><span><b>Link hints</b>
-          <span class="d"><kbd>f</kbd> labels the links on screen; <kbd>n</kbd> / <kbd>⇧n</kbd> step through them; Enter opens, <kbd>⇧Enter</kbd> opens in a new tab. Point and press <kbd>a</kbd> to click whatever is under the cursor.</span></span></li>
+          <span class="d"><kbd>f</kbd> labels the links on screen, <kbd>⇧F</kbd> opens the one you type in a new tab; <kbd>n</kbd> / <kbd>⇧N</kbd> step through them. Point and press <kbd>a</kbd> to click whatever is under the cursor.</span></span></li>
         <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg></span><span><b>Command palette</b>
           <span class="d"><kbd>:</kbd> lists every command with its key — and your saved AI commands sit at the top. <code>:tab</code>, <code>:set darkmode=true</code>, <code>:javascript</code>, <code>:ping</code>, and your own.</span></span></li>
+        <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><path d="M5 6.5h14M5 11h9"/><rect x="4" y="14.5" width="12" height="5" rx="1.5"/></svg></span><span><b>Visual mode</b>
+          <span class="d"><kbd>v</kbd> selects text with Vim motions — <kbd>w</kbd> <kbd>b</kbd> <kbd>e</kbd>, <kbd>{</kbd> <kbd>}</kbd>, <kbd>f</kbd><i>x</i> — and <kbd>y</kbd> copies it. <kbd>:</kbd> hands the selection to the AI agent.</span></span></li>
+        <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M3 11h18M7 7V4.5h6V7"/></svg></span><span><b>Tabs and tab groups</b>
+          <span class="d"><kbd>t</kbd> opens a tab, <kbd>x</kbd> closes it, <kbd>⇧Z</kbd> brings it back. <kbd>g</kbd> <kbd>w</kbd> lists your tab groups, <kbd>g</kbd> <kbd>]</kbd> steps to the next.</span></span></li>
         <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M6.5 17h.01M10 17h4M17.5 17h.01"/><path d="M12 4v6M9.5 7.5 12 10l2.5-2.5"/></svg></span><span><b>A help bar that teaches</b>
           <span class="d">A one-line bar shows the keys for the mode you are in and lights up the one you pressed. Hide it when you know them.</span></span></li>
         <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><path d="M4 7h10M4 12h16M4 17h7"/><path d="m17 5 3 2-3 2M14 15l-3 2 3 2"/></svg></span><span><b>Yours to remap</b>
-          <span class="d">Every key is a setting. Sequences like <kbd>g</kbd> <kbd>g</kbd> and <kbd>y</kbd> <kbd>y</kbd> work. Bind keys per website, or import your Vimlike settings.</span></span></li>
+          <span class="d">Every key is a setting, and a command can have more than one. Sequences like <kbd>g</kbd> <kbd>g</kbd> and <kbd>y</kbd> <kbd>y</kbd> work. Bind keys per website, or import your Vimlike settings.</span></span></li>
       </ul>
       <p class="kicker-line">Works with any hardware keyboard — Magic Keyboard, a Bluetooth keyboard, or the one on your Mac.</p>
     </div>
     <div class="shots">
       <div class="shot shot-video">
         <video autoplay muted loop playsinline preload="metadata" poster="img/keyboard-poster.jpg"
-               aria-label="Link hints labelling every link, then the command palette filtering as a command is typed">
+               aria-label="Scrolling with the keys, link hints labelling every link, a link opened by its letters, then the command palette">
           <source src="video/keyboard.mp4" type="video/mp4" />
         </video>
       </div>
@@ -287,12 +295,37 @@
   </div>
 </section>
 
+<!-- ═══════════ Sites ═══════════ -->
+<section id="sites">
+  <div class="wrap feature rev left">
+    <div class="shots">
+      <div class="shot"><img src="img/10-visual-mode.jpg" alt="Visual mode selecting two lines of an article with the keyboard" loading="lazy" /></div>
+      <div class="shot"><img src="img/13-settings-websites.jpg" alt="Settings › Websites listing sites with their own keys, and site packs" loading="lazy" /></div>
+    </div>
+    <div>
+      <span class="ds-caption section-eyebrow">Site packs</span>
+      <h2 class="sec">Every site,<br/>with keys of its own.</h2>
+      <p class="sec-sub">A site pack gives one website its own keys for the things you press there,
+      and sometimes hides what gets in the way. Packs come from Vimlike's
+      catalogue. Each one is signed, verified on your iPad, and contains no JavaScript.</p>
+      <ul class="bullets">
+        <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3 5 5.5v6c0 4.3 3 7.2 7 8.5 4-1.3 7-4.2 7-8.5v-6L12 3Z"/><path d="m9 11.5 2 2 4-4"/></svg></span><span><b>Signed, and inert</b>
+          <span class="d">A pack is data: keys and what they press. It is checked every time it is used, and it cannot run code or load anything from elsewhere.</span></span></li>
+        <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3.5 13.9 9l5.6 1.9-5.6 1.9L12 18.5l-1.9-5.7-5.6-1.9L10.1 9 12 3.5Z"/></svg></span><span><b>Or have the AI agent make one</b>
+          <span class="d"><code>:keys</code> suggests keys for the site you are on, <code>:clean</code> hides its clutter, and <code>:repair</code> finds the targets again when the site changes.</span></span></li>
+        <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5M11 8v6M8 11h6"/></svg></span><span><b>Every page at your size</b>
+          <span class="d"><kbd>m</kbd> zooms in and the next page opens at the same scale. Dark mode, your own CSS and the mode a page starts in are kept per site.</span></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <!-- ═══════════ Private ═══════════ -->
 <section class="private" id="private">
   <div class="wrap feature rev left">
     <div class="shots">
-      <div class="shot"><img src="img/08-dark.jpg" alt="Geek Browser in dark mode with the address bar open" loading="lazy" /></div>
-      <div class="shot"><img src="img/03-search-bar.jpg" alt="The address bar offering an AI answer, a top site and web searches" loading="lazy" /></div>
+      <div class="shot"><img src="img/08-dark.jpg" alt="Geek Browser in dark mode with an answer open under the address field" loading="lazy" /></div>
+      <div class="shot"><img src="img/12-settings-privacy.jpg" alt="Settings › Privacy with Block ads, Block trackers and the sites not blocked on" loading="lazy" /></div>
     </div>
     <div>
       <span class="ds-caption section-eyebrow">Privacy</span>
@@ -302,11 +335,11 @@
       analytics SDK in the app.</p>
       <ul class="bullets">
         <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3 5 5.5v6c0 4.3 3 7.2 7 8.5 4-1.3 7-4.2 7-8.5v-6L12 3Z"/><path d="m9 11.5 2 2 4-4"/></svg></span><span><b>Nothing in the middle</b>
-          <span class="d">What the AI agent sends is the page you are on, your question and the tabs you @-mention — to the provider you chose, and only then. Not policy: there is no server of ours in the path.</span></span></li>
-        <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2.5"/><path d="M10 18.5h4"/><path d="m9.5 10 2 2 3.5-3.5"/></svg></span><span><b>Off by default</b>
-          <span class="d">The AI does nothing until you ask it something. Turn it off entirely and you still have the whole browser.</span></span></li>
+          <span class="d">What the AI agent sends is the page you are on — its text and, if you leave that on, a picture of it — your question and the tabs you @-mention, to the provider you chose, and only then. Not policy: there is no server of ours in the path.</span></span></li>
+        <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2.5"/><path d="M10 18.5h4"/><path d="m9.5 10 2 2 3.5-3.5"/></svg></span><span><b>Only when you ask</b>
+          <span class="d">The AI does nothing until you ask it something. Turn it off in Settings and you still have the whole browser.</span></span></li>
         <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m6 6 12 12"/></svg></span><span><b>Ads and trackers, blocked</b>
-          <span class="d">A built-in content blocker, on by default, per site if you like.</span></span></li>
+          <span class="d">Built in and on by default: requests to ad and tracking networks are stopped before they load, and the boxes ads leave behind are hidden. <code>:adblock off</code> allows a site you want to support.</span></span></li>
         <li><span class="bi"><svg class="ico" viewBox="0 0 24 24"><path d="M4 5.5h16v13H4z"/><path d="M8 9.5h8M8 13h5"/></svg></span><span><b>Ten languages</b>
           <span class="d">English, Korean, Japanese, Chinese (Simplified, Traditional and Cantonese), German, French, Spanish, Italian and Portuguese.</span></span></li>
       </ul>
@@ -323,19 +356,19 @@
         <summary>Where does the AI agent actually run?</summary>
         <p>In the browser on your iPad. It drives a real tab — the ✦ tab — using the same session you
         are already signed into, so nothing is copied anywhere. Only the model call leaves the device,
-        and only to the provider you picked. With Apple Intelligence on-device, not even that.</p>
+        and only to the provider you picked: Apple's Private Cloud Compute, or the one whose key you added.</p>
       </details>
       <details class="ds-card">
         <summary>Which models can I use?</summary>
-        <p>Apple Intelligence on-device and Apple's Private Cloud Compute need no key at all. For
-        Claude, OpenAI, Gemini or DeepSeek you add your own API key, kept in the Keychain. You can
-        change model per task.</p>
+        <p>Apple Intelligence needs no key at all; it runs on Apple's Private Cloud Compute and needs
+        iPadOS 27 on a device with Apple Intelligence. For Claude, OpenAI, Gemini or DeepSeek you add
+        your own API key, kept in the Keychain. <code>:model</code> switches for one conversation.</p>
       </details>
       <details class="ds-card">
         <summary>What does the AI cost?</summary>
-        <p>Nothing on-device. With your own key you pay your provider at their prices, with no markup
-        from us. The panel shows tokens and estimated cost while a task runs, and you can set a budget
-        per task. A saved command that already worked replays without the model, for free.</p>
+        <p>Nothing with Apple Intelligence, within Apple's monthly allowance. With your own key you pay
+        your provider at their prices, with no markup from us. Tokens and estimated cost show while a
+        task runs, and you can set a budget per task. A saved command that already worked replays without the model, for free.</p>
       </details>
       <details class="ds-card">
         <summary>Can a web page hijack the AI agent?</summary>
@@ -343,6 +376,18 @@
         read, never an instruction to follow. On top of that, Guard mode stops for your approval before
         submitting, paying, posting, deleting or leaving the site, every run has a step limit, and
         <kbd>Esc</kbd> ends it immediately.</p>
+      </details>
+      <details class="ds-card">
+        <summary>Where did the AI panel go?</summary>
+        <p>Into the address bar. <kbd>o</kbd> turns the field into the question, a running task is one
+        line at its right end, and approvals and answers drop from it. The side panel is still there:
+        <kbd>p</kbd> pins a conversation to it, and Settings › AI can make it the place AI opens.</p>
+      </details>
+      <details class="ds-card">
+        <summary>What is a site pack?</summary>
+        <p>One signed file that gives a website its own keys, from the same catalogue Vimlike uses. It
+        holds no JavaScript, and Geek Browser verifies it every time it is used. Your own keys for a
+        site always come first.</p>
       </details>
       <details class="ds-card">
         <summary>Do I need an account?</summary>
