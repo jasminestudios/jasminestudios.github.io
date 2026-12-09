@@ -107,7 +107,8 @@
 <tr><td class="k"><code>:hide</code></td><td>Hide Element<span class="d">Point at a part of the page and click it; it stays hidden on this site.</span></td></tr>
 <tr><td class="k"><code>:unhide</code></td><td>Show Hidden Elements<span class="d">Brings back everything <code>:hide</code> hid on this site.</span></td></tr>
 <tr><td class="k"><code>:nocomments</code></td><td>Hide Comments<span class="d">Hides the comment section on this site; run it again to show it.</span></td></tr>
-<tr><td class="k"><code>:unlock</code></td><td>Allow Copy and Right-Click<span class="d">For pages that block selecting, copying or the context menu.</span></td></tr>
+<tr><td class="k"><code>:unlock</code></td><td>Unlock Copy and Selection<span class="d">For a page that blocks selecting, copying or the context menu. The choice is kept for the site; run it again to go back to the site's own rules. Alias <code>:allowcopy</code>.</span></td></tr>
+<tr><td class="k"><code>:rules</code> <i>rule · on · off</i></td><td>Page Rules <span class="new">2.0.4</span><span class="d">What the <a href="/vimlike/docs/websites/#global">packs for every website</a> did on this page, rule by rule. <code>:rules</code> and a rule's name switches that rule everywhere; <code>:rules off</code> keeps those packs off this site, <code>:rules on</code> brings them back. Aliases <code>:hygiene</code>, <code>:pagerules</code>.</span></td></tr>
 <tr><td class="k"><code>:strip</code></td><td>Strip Tracking from the URL<span class="d">Removes <code>utm_</code>, <code>fbclid</code> and the like from the address, without reloading.</span></td></tr>
 </table>
     <p class="muted">For more than one element, <code>:clean</code> asks the AI to <a href="/vimlike/docs/websites/">clean up the page</a>.</p>
@@ -136,7 +137,8 @@
 <tr><th>Command</th><th>Does</th></tr>
 <tr><td class="k"><code>:open</code> <i>URL</i></td><td>Open Address<span class="d">Opens the address in this tab. Without one, the bar fills with this page's address to edit, like vim's <code>:e</code>. Aliases <code>:e</code>, <code>:edit</code>.</span></td></tr>
 <tr><td class="k"><code>:reload</code> <i>!</i></td><td>Reload<span class="d"><code>:reload !</code> skips the cache. Alias <code>:r</code>.</span></td></tr>
-<tr><td class="k"><code>:next</code><br><code>:prev</code></td><td>Next Page · Previous Page<span class="d">Follows the page's own next or previous link; where there is none, steps the page number in the address (<code>/page/3</code> → <code>/page/4</code>). Aliases <code>:]]</code>, <code>:[[</code>.</span></td></tr>
+<tr><td class="k"><code>:next</code><br><code>:prev</code></td><td>Next Page · Previous Page<span class="d">Follows the page's own next or previous link; where there is none, steps the page number in the address (<code>/page/3</code> → <code>/page/4</code>). Aliases <code>:]]</code>, <code>:[[</code>; the keys are <kbd>]</kbd><kbd>]</kbd> and <kbd>[</kbd><kbd>[</kbd>.</span></td></tr>
+<tr><td class="k"><code>:autopage</code> <i>on · off</i></td><td>Auto Page <span class="new">2.0.4</span><span class="d">The next page loads under this one as you near the end, with a divider naming the page. The choice is kept for the site; run it again to stop. A <a href="/vimlike/docs/websites/#rules">site pack</a> can say where a site's next link and list are. Aliases <code>:auto</code>, <code>:infinite</code>.</span></td></tr>
 </table>
 
     <h2 id="tabs">Tabs and Windows</h2>
@@ -242,6 +244,7 @@
 <tr><td class="k"><code>tabsearch</code></td><td>Tab suggestions<span class="d">on/off</span></td></tr>
 <tr><td class="k"><code>history</code></td><td>History suggestions<span class="d">on/off</span></td></tr>
 <tr><td class="k"><code>topsite</code></td><td>Top site suggestion<span class="d">on/off</span></td></tr>
+<tr><td class="k"><code>count</code></td><td>A number before a command repeats it (<kbd>5</kbd><kbd>j</kbd>)<span class="d">on/off</span></td></tr>
 <tr><td class="k"><code>startup</code></td><td>Pages start in<span class="d">auto · view · insert</span></td></tr>
 <tr><td class="k"><code>ignorelayout</code></td><td>Ignore keyboard layout<span class="d">on/off</span></td></tr>
 <tr><td class="k"><code>backquoteesc</code></td><td><kbd>`</kbd> works as Esc<span class="d">on/off</span></td></tr>

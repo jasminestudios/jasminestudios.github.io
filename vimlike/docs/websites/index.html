@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Vimlike Websites &amp; Site Packs — per-site keys, AI-made shortcuts and signed packs</title>
-<meta name="description" content="How Vimlike shapes one website: the toolbar popup, Suggest shortcuts and Clean up this page, keys you add by picking an element, the website's own styles, CSS, script and switches, and the signed site pack catalogue with its JSON format." />
+<meta name="description" content="How Vimlike shapes one website: the toolbar popup, Suggest shortcuts and Clean up this page, keys you add by picking an element, the website's own styles, CSS, script and switches, the signed site pack catalogue with page rules and auto page, the packs for every website (Web Hygiene, Web Unlock), and the pack format." />
 <link rel="canonical" href="https://www.jasminestudios.net/vimlike/docs/websites/" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-C3MM12Q509"></script>
 <script>
@@ -48,6 +48,8 @@
       <a href="#clean">Clean up this page</a>
       <a href="#mine">A website's own settings</a>
       <a href="#packs">Site packs</a>
+      <a href="#rules">Page rules &amp; auto page</a>
+      <a href="#global">Packs for every website</a>
       <a href="#format">The pack format</a>
       <a href="#transfer">Export &amp; import</a>
     </div>
@@ -71,6 +73,7 @@
     <table>
       <tr><th>Card</th><th>What is in it</th></tr>
       <tr><td class="k"><b>Site Pack</b></td><td>Shown only when the catalogue has a pack for this site. Before installing: its name, what it does, how many keys. After: every key with a switch, the keys it hands back to the site, its CSS, Update when a new version is out, Remove. Installing applies at once, no reload.</td></tr>
+      <tr><td class="k"><b>All Sites</b> <span class="new">2.0.4</span></td><td>The <a href="#global">packs for every website</a> and what they did on this page, each rule with a switch, and one switch that keeps them off this site.</td></tr>
       <tr><td class="k"><b>This Website</b></td><td><b>✦ My shortcuts</b> — what the AI made for you here, each key and style with a ✕, and the two buttons below: <b>Suggest shortcuts</b> and <b>Clean up this page</b>. Under it, the site's switches: Vimlike on/off/auto, start in Normal or Insert, dark mode. <b>Customize</b> turns the website's own settings on for a site that only had a pack.</td></tr>
     </table>
 
@@ -96,7 +99,7 @@
     XPath and checks it on the page before it is shown to you.</p>
     <p class="note"><b>By hand instead.</b> Press <kbd>g</kbd><kbd>k</kbd> on any page, click the element, press the key you
     want and name it. Or in Settings › Websites › the site › <b>Add…</b>, give a key a click target, an address, or several
-    steps (click, move to the next match, scroll, wait, open).</p>
+    steps (click, move to the next match, scroll, wait, open, remove an element, unlock scrolling).</p>
 
     <h2 id="clean">Clean up this page</h2>
     <figure class="shot">
@@ -148,9 +151,50 @@
       <li><b>First visit.</b> The HUD announces a pack's main keys the first time you open the site (Settings › Websites ›
         Preferences: first visit, always, never).</li>
     </ul>
+    <p>In Settings, an installed pack's card is in three groups: <b>Shortcuts</b> (the keys it adds and the keys it gives
+    back to the site), <b>Page Changes</b> (its rules, CSS, direct links, auto page, copy and selection) and <b>AI Features</b>
+    (its AI commands). <b>View Source</b>, automatic updates and <b>Remove</b> close the card.</p>
+    <p>A pack that needs a newer Vimlike than yours is not lost on you: the catalogue offers the newest version your app can
+    run and says what the app update brings. Where there is none, the popup says which Vimlike build the pack needs.</p>
     <p class="muted">Packs at the time of writing: Amazon, Bing, ChatGPT, Claude, Clien, DuckDuckGo, Figma, GitHub, Gmail,
     Google Calendar, Google Docs, Google Drive, Google News, Google Search, The Guardian, Hacker News, Instagram, Jira, Netflix,
     Reddit, Slack, Stack Overflow, Wikipedia, X and YouTube. Want one for a site you use? <a href="mailto:support@jasminestudios.net">Tell us</a>.</p>
+
+    <h2 id="rules">Page rules and auto page <span class="new">2.0.4</span></h2>
+    <p>A pack can change the page as well as add keys. Each change is a <b>rule</b> with a switch of its own in the pack's
+    card, marked <i>on load</i> or <i>as the page changes</i>.</p>
+    <table>
+      <tr><th>A pack can</th><th>For example</th></tr>
+      <tr><td class="k">Remove elements</td><td>YouTube's ad slots, and ads skipped as they appear; Wikipedia's fundraising banners. An element holding most of the page's text is never removed.</td></tr>
+      <tr><td class="k">Start a rule off</td><td>YouTube's <b>Hide Shorts</b> — the Shorts shelves, the side menu entry, a channel's Shorts tab — arrives switched off; turn it on in Settings › Websites. An update keeps your switches. <span class="new">2.0.5</span></td></tr>
+      <tr><td class="k">Make links direct</td><td>Google results open the real address, not Google's redirect.</td></tr>
+      <tr><td class="k">Unlock copy and selection</td><td>On sites that block selecting, copying or the context menu. <code>:unlock</code> does it by hand on any site.</td></tr>
+      <tr><td class="k">Auto page</td><td>The next page is loaded under this one as you near the end, with a divider naming the page. On for Google and Bing results; Hacker News, Stack Overflow lists and Amazon search wait for <code>:autopage</code>, which also works on sites with no pack and keeps its choice per site.</td></tr>
+    </table>
+    <p>Rules are still not code: a rule names elements and what to do with them, from a short fixed list. Auto page fetches
+    the next page from the same site and adds its list to this one without running anything from it. Your own keys can use the
+    new steps, and <b>Clean up this page</b> can set up auto page for a site — the <b>Auto page</b> chip — from the next-page
+    link and the list the AI points at.</p>
+
+    <h2 id="global">Packs for every website <span class="new">2.0.4</span></h2>
+    <p>Two packs belong to no site: their rules run on every page. They are in Settings › Websites › <b>All Sites</b> and in
+    the popup's All Sites card, each rule with a switch. A rule switched off there is off everywhere; a website's own settings,
+    or <code>:rules off</code>, keep these packs off one site; <code>:rules</code> on a page lists what ran there.</p>
+    <table>
+      <tr><th>Web Hygiene</th><th>Installs itself. Remove it and it stays removed.</th></tr>
+      <tr><td class="k">Hide "open in app" banners</td><td>On.</td></tr>
+      <tr><td class="k">Close known cookie banners</td><td>On.</td></tr>
+      <tr><td class="k">Unlock scrolling behind a dismissed overlay</td><td>Off until you turn it on.</td></tr>
+    </table>
+    <table>
+      <tr><th>Web Unlock <span class="new">2.0.5</span></th><th>Waits for you: press Install in All Sites. Gives back what sites take away.</th></tr>
+      <tr><td class="k">Copy and select text where the site blocks it</td><td>On. Steps in only where the page is in the way: a field or an editor keeps its own copy and cut.</td></tr>
+      <tr><td class="k">Paste into fields that refuse it</td><td>On. A paste the site handled itself is left alone.</td></tr>
+      <tr><td class="k">Keep the right-click menu</td><td>Off until you turn it on. Never on web apps that draw their own menu — Google's apps, Figma, Notion, Office and the like.</td></tr>
+      <tr><td class="k">Open redirect links at their real address</td><td>On. Google, Facebook, Messenger, Instagram, YouTube, Reddit, Slack, Steam, LinkedIn, DuckDuckGo, Tumblr, VK and Zhihu links go straight where they point.</td></tr>
+      <tr><td class="k">Take tracking parameters off links</td><td>On. <code>utm_…</code>, <code>fbclid</code>, <code>gclid</code>, <code>msclkid</code> and the like come off links, and off what <kbd>y</kbd><kbd>y</kbd> and <kbd>y</kbd><kbd>f</kbd> copy. The address bar is left alone; <code>:strip</code> cleans that.</td></tr>
+    </table>
+    <p class="muted">These rules work in the page itself; text inside a frame from another site is not unlocked.</p>
 
     <h2 id="format">The pack format</h2>
     <p>For the curious — and for anyone who wants to read what an installed pack does: <b>View Source</b> in the site's sheet
@@ -181,6 +225,20 @@
     <code>move</code> to the next or previous match of an XPath, <code>reveal</code> one element, <code>scroll</code> top or
     bottom, <code>media</code> end — each with an optional <code>if</code> / <code>unless</code>. A <code>"trigger": "load"</code>
     action runs when the page loads. Your own keys use the same steps.</p>
+    <p>Rules <span class="new">2.0.4</span> are actions with a trigger and no key:</p>
+<pre><code>"actions": [
+  { "id": "ads", "title": "Remove ad slots", "trigger": "mutation",   // as the page changes; "load" runs once
+    "default": "on",                                                  // "off": waits for its switch
+    "steps": [ { "remove": "//ytd-rich-item-renderer[.//ytd-ad-slot-renderer]" } ] }
+],
+"links":    [ { "match": "^https://www\\.google\\.com/url\\?", "param": "q" } ],   // redirects made direct
+"unlock":   { "select": true, "copy": true, "contextmenu": true },
+"autopage": { "next": "//a[@id='pnnext']", "content": "//div[@id='search']", "default": "on" }</code></pre>
+    <p>Steps for rules: <code>remove</code> an element, <code>style</code> it (a short list of properties: overflow, position
+    and the like) or set an <code>attr</code>. A pack for every website says <code>"scope": "global"</code>; it holds rules and
+    CSS only — no keys, no AI commands — and its rules may also <code>guard</code> copy, selection, paste or the context menu,
+    make redirect links <code>direct</code> and <code>clean</code> tracking parameters. <code>"install": "manual"</code> makes
+    it wait for the Install button.</p>
 
     <h2 id="transfer">Export and import</h2>
     <p>Settings › Websites › Backup writes every website's settings — packs, keys, AI commands, CSS, scripts and switches — to one

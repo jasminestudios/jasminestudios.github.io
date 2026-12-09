@@ -45,6 +45,9 @@
       <a href="#tabs">Tabs</a>
       <a href="#navigation">Navigation</a>
       <a href="#bar">Bar</a>
+      <a href="#counts">Counts</a>
+      <a href="#marks">Marks</a>
+      <a href="#frames">Frames</a>
       <a href="#visual">Visual mode</a>
       <a href="#in-the-bar">In the bar</a>
       <a href="#system">System keys</a>
@@ -66,7 +69,8 @@
 
     <p class="toc"><a href="#modes">Modes</a> <a href="#scrolling">Scrolling</a> <a href="#links">Links</a>
     <a href="#tabs">Tabs</a> <a href="#navigation">Navigation</a> <a href="#bar">Bar</a> <a href="#modes-1">Mode keys</a>
-    <a href="#view-media">View &amp; media</a> <a href="#visual">Visual mode</a> <a href="#in-the-bar">In the bar</a>
+    <a href="#view-media">View &amp; media</a> <a href="#counts">Counts</a> <a href="#marks">Marks</a>
+    <a href="#frames">Frames</a> <a href="#visual">Visual mode</a> <a href="#in-the-bar">In the bar</a>
     <a href="#system">System keys</a></p>
 
     <h2 id="modes">Modes</h2>
@@ -74,8 +78,8 @@
     <table>
       <tr><th>Mode</th><th>What it is</th></tr>
       <tr><td class="k"><b>Normal</b></td><td>The keys below work. This is where a page starts (or Insert, per site or globally in Settings › General).</td></tr>
-      <tr><td class="k"><b>Insert</b></td><td>Every key goes to the page. You enter it by clicking into a field, with <kbd>i</kbd> or <kbd>⌃i</kbd>; <kbd>Esc</kbd> brings Normal back. On a keyboard without a comfortable Esc, Settings › Keyboard can make <kbd>`</kbd> or <kbd>§</kbd> act as Esc.</td></tr>
-      <tr><td class="k"><b>Link</b></td><td>After <kbd>f</kbd> or <kbd>⇧F</kbd>: every link and button carries a label; typing it opens the link. <kbd>n</kbd> / <kbd>⇧N</kbd> move the selection, <kbd>↩</kbd> opens it, <kbd>⌫</kbd> deletes a typed letter, <kbd>Esc</kbd> leaves.</td></tr>
+      <tr><td class="k"><b>Insert</b></td><td>Every key goes to the page. You enter it by clicking into a field, with <kbd>i</kbd> or <kbd>⌃i</kbd>; <kbd>Esc</kbd> brings Normal back. <kbd>⌃v</kbd> passes just the next key to the page. On a keyboard without a comfortable Esc, Settings › Keyboard can make <kbd>`</kbd> or <kbd>§</kbd> act as Esc.</td></tr>
+      <tr><td class="k"><b>Link</b></td><td>After <kbd>f</kbd> or <kbd>⇧F</kbd>: every link and button carries a label; typing it opens the link — or copies it, hovers over it, opens its image, with the <a href="#label-actions">label actions</a>. <kbd>n</kbd> / <kbd>⇧N</kbd> move the selection, <kbd>↩</kbd> opens it, <kbd>⌫</kbd> deletes a typed letter, <kbd>Esc</kbd> leaves.</td></tr>
       <tr><td class="k"><b>Visual</b></td><td>Select text with vim's motions: <kbd>v</kbd>, <kbd>⇧V</kbd> for lines, <kbd>c</kbd> for a caret without a selection. <a href="#visual">The keys</a>.</td></tr>
       <tr><td class="k"><b>Bar</b></td><td>The bar is open (<kbd>o</kbd>, <kbd>/</kbd> or <kbd>:</kbd>). It has <a href="#in-the-bar">keys of its own</a>.</td></tr>
     </table>
@@ -103,7 +107,19 @@
 <tr><td class="k"><kbd>⇧F</kbd></td><td>Link hints → new tab<span class="d">Same labels; the link opens in a background tab.</span></td></tr>
 <tr><td class="k"><kbd>/</kbd></td><td>Find a link by name<span class="d">The bar filters the page's links as you type; Enter opens the highlighted one.</span></td></tr>
 <tr><td class="k"><kbd>g</kbd><kbd>/</kbd></td><td>Find text on the page<span class="d">Type, Enter; the match is selected and scrolled to. n / N for the next and previous match.</span></td></tr>
+<tr><td class="k"><kbd>g</kbd><kbd>l</kbd></td><td>Open several links<span class="d">The labels stay up: every label you type opens its link in a tab behind this one, until Esc.</span></td></tr>
 <tr><td class="k"><kbd>g</kbd><kbd>k</kbd></td><td>Add a key to an element<span class="d">Click a button or link on the page, press the key you want for it, name it. Saved into the website's settings.</span></td></tr>
+</table>
+<h3 id="label-actions">Label actions</h3>
+<table>
+<tr><th>Key</th><th>Does</th></tr>
+<tr><td class="k"><kbd>y</kbd><kbd>f</kbd></td><td>Copy a link's address<span class="d">Labels as with f; the one you type is copied instead of opened.</span></td></tr>
+<tr><td class="k"><kbd>y</kbd><kbd>l</kbd></td><td>Copy a link's text<span class="d">What the link shows: its text, or a picture's description.</span></td></tr>
+<tr><td class="k"><kbd>y</kbd><kbd>p</kbd></td><td>Copy a block of text<span class="d">A paragraph, a code block or a table cell.</span></td></tr>
+<tr><td class="k"><kbd>y</kbd><kbd>i</kbd></td><td>Copy an image's address</td></tr>
+<tr><td class="k"><kbd>g</kbd><kbd>⇧I</kbd></td><td>Open an image in a new tab</td></tr>
+<tr><td class="k"><kbd>g</kbd><kbd>h</kbd></td><td>Hover over an element<span class="d">For menus and previews that open under the pointer.</span></td></tr>
+<tr><td class="k"><kbd>g</kbd><kbd>i</kbd></td><td>Pick a text field<span class="d">Labels on the page's fields only; the one you type gets the cursor.</span></td></tr>
 </table>
 <h3 id="link-mode">Link mode</h3>
 <table>
@@ -121,6 +137,7 @@
 <tr><td class="k"><kbd>q</kbd><span class="muted"> · </span><kbd>⌃j</kbd><span class="muted"> · </span><kbd>g</kbd><kbd>⇧T</kbd></td><td>Previous tab</td></tr>
 <tr><td class="k"><kbd>g</kbd><kbd>1</kbd></td><td>Tab 1<span class="d">g 2 … g 9 for the others.</span></td></tr>
 <tr><td class="k"><kbd>g</kbd><kbd>$</kbd></td><td>Last tab</td></tr>
+<tr><td class="k"><kbd>^</kbd></td><td>The tab used before this one<span class="d">Press it again to come back: two tabs, one key.</span></td></tr>
 <tr><td class="k"><kbd>y</kbd><kbd>t</kbd></td><td>Duplicate the tab</td></tr>
 <tr><td class="k"><kbd>y</kbd><kbd>⇧T</kbd></td><td>Duplicate into a private tab</td></tr>
 <tr><td class="k"><kbd>&lt;</kbd><kbd>&lt;</kbd></td><td>Move the tab left<span class="d">One place per press. :tabmove moves it further.</span></td></tr>
@@ -137,7 +154,15 @@
 <tr><td class="k"><kbd>r</kbd></td><td>Reload</td></tr>
 <tr><td class="k"><kbd>g</kbd><kbd>u</kbd></td><td>Up one level in the URL<span class="d">/blog/2026/post → /blog/2026/</span></td></tr>
 <tr><td class="k"><kbd>g</kbd><kbd>⇧U</kbd></td><td>To the site's root</td></tr>
+<tr><td class="k"><kbd>⌃a</kbd></td><td>Number in the URL up by one<span class="d">/page/3 → /page/4. A count steps further: 5 ⌃a.</span></td></tr>
+<tr><td class="k"><kbd>⌃x</kbd></td><td>Number in the URL down by one</td></tr>
+<tr><td class="k"><kbd>]</kbd><kbd>]</kbd></td><td>Next page<span class="d">Follows the page's own next link; where there is none, steps the page number in the address. The same as :next.</span></td></tr>
+<tr><td class="k"><kbd>[</kbd><kbd>[</kbd></td><td>Previous page</td></tr>
 <tr><td class="k"><kbd>y</kbd><kbd>y</kbd></td><td>Copy the URL</td></tr>
+<tr><td class="k"><kbd>g</kbd><kbd>m</kbd></td><td>Set a mark<span class="d">Then a letter: a–z remembers this place on this page, A–Z remembers the page too. See Marks.</span></td></tr>
+<tr><td class="k"><kbd>'</kbd></td><td>Go to a mark<span class="d">Then the letter. ' ' returns to where the last jump left from.</span></td></tr>
+<tr><td class="k"><kbd>g</kbd><kbd>f</kbd></td><td>Next frame<span class="d">Moves the keys to the next frame of the page. See Frames.</span></td></tr>
+<tr><td class="k"><kbd>g</kbd><kbd>⇧F</kbd></td><td>Back to the page<span class="d">From a frame to the page that holds it.</span></td></tr>
 </table>
 <h3 id="bar">Bar</h3>
 <table>
@@ -148,11 +173,12 @@
 <h3 id="modes">Modes</h3>
 <table>
 <tr><th>Key</th><th>Does</th></tr>
-<tr><td class="k"><kbd>i</kbd></td><td>Focus the first text field<span class="d">Puts the cursor in the page's first input and enters Insert mode.</span></td></tr>
+<tr><td class="k"><kbd>i</kbd></td><td>Focus a text field<span class="d">The field you typed in last if it is still there, else the first one on screen. Tab and ⇧Tab then walk the page's fields until you type.</span></td></tr>
 <tr><td class="k"><kbd>⌃i</kbd></td><td>Insert mode<span class="d">Every key goes to the page until Esc.</span></td></tr>
 <tr><td class="k"><kbd>v</kbd></td><td>Visual mode<span class="d">Select text with vim motions (below).</span></td></tr>
 <tr><td class="k"><kbd>⇧V</kbd></td><td>Visual line mode</td></tr>
 <tr><td class="k"><kbd>c</kbd></td><td>Caret mode<span class="d">Move a cursor through the text without selecting; v starts a selection from it.</span></td></tr>
+<tr><td class="k"><kbd>⌃v</kbd></td><td>Pass the next key to the page<span class="d">For a site's own shortcut on a key Vimlike has taken.</span></td></tr>
 </table>
 <h3 id="view-media">View &amp; media</h3>
 <table>
@@ -162,6 +188,37 @@
 <tr><td class="k"><kbd>⌃p</kbd></td><td>Picture in picture</td></tr>
 <tr><td class="k"><kbd>?</kbd></td><td>Shortcut help<span class="d">The cheat sheet along the bottom of the window, with this site's pack keys.</span></td></tr>
 </table>
+
+<h2 id="counts">Counts <span class="new">2.0.5</span></h2>
+    <p>A number typed before a command repeats it, as in vim.</p>
+    <table>
+      <tr><th>Keys</th><th>Does</th></tr>
+      <tr><td class="k"><kbd>5</kbd><kbd>j</kbd></td><td>Scroll down five steps</td></tr>
+      <tr><td class="k"><kbd>3</kbd><kbd>x</kbd></td><td>Close this tab and the two after it</td></tr>
+      <tr><td class="k"><kbd>3</kbd><kbd>g</kbd><kbd>t</kbd> · <kbd>3</kbd><kbd>g</kbd><kbd>⇧T</kbd></td><td>Go to the third tab · three tabs back</td></tr>
+      <tr><td class="k"><kbd>2</kbd><kbd>⇧H</kbd></td><td>Two pages back in history</td></tr>
+      <tr><td class="k"><kbd>2</kbd><kbd>i</kbd></td><td>The page's second text field</td></tr>
+      <tr><td class="k"><kbd>2</kbd><kbd>g</kbd><kbd>u</kbd></td><td>Two levels up the address</td></tr>
+    </table>
+    <p>A digit counts only when no key of yours is bound to it, and a count lapses after three seconds, so a forgotten
+    number cannot close tabs later. A leading <kbd>0</kbd> stays the page's key, and on YouTube and Netflix watch pages the
+    digits are left to the player. Settings › Keyboard has the switch; <code>:set nocount</code> turns it off from the page.</p>
+
+<h2 id="marks">Marks <span class="new">2.0.5</span></h2>
+    <table>
+      <tr><th>Keys</th><th>Does</th></tr>
+      <tr><td class="k"><kbd>g</kbd><kbd>m</kbd> <kbd>a</kbd>–<kbd>z</kbd></td><td>Remember this scroll position, for this page</td></tr>
+      <tr><td class="k"><kbd>g</kbd><kbd>m</kbd> <kbd>⇧A</kbd>–<kbd>⇧Z</kbd></td><td>Remember the page and the position. Reachable from any page: a tab already showing it comes forward, else this tab goes there</td></tr>
+      <tr><td class="k"><kbd>'</kbd> and the letter</td><td>Go to the mark</td></tr>
+      <tr><td class="k"><kbd>'</kbd><kbd>'</kbd></td><td>Back to where the last jump — a mark, <kbd>g</kbd><kbd>g</kbd> or <kbd>⇧G</kbd> — left from</td></tr>
+    </table>
+    <p class="muted">The key is <kbd>g</kbd><kbd>m</kbd> because <kbd>m</kbd> is zoom. Marks are kept on your device, for the 150 pages marked most recently.</p>
+
+<h2 id="frames">Frames <span class="new">2.0.5</span></h2>
+    <p>Vimlike works inside a page's frames: an embedded document, a frameset, a comment box from another site. Keys pressed
+    while a frame has focus scroll that frame, edit its fields and select its text. <kbd>f</kbd> and the label actions put one
+    set of labels over the page and every frame on screen. <kbd>g</kbd><kbd>f</kbd> moves the keys to the next frame,
+    <kbd>g</kbd><kbd>⇧F</kbd> back to the page. A page that cannot scroll itself hands the scroll keys to the frame that fills it.</p>
 
 <h2 id="visual">Visual mode</h2>
     <p>Press <kbd>v</kbd> on a page and a selection starts at the top of what is on screen; <kbd>⇧V</kbd> selects whole lines; <kbd>c</kbd> places a caret you can move first. Inside, the keys are vim's, and every other key is swallowed so a stray letter cannot scroll you away.</p>

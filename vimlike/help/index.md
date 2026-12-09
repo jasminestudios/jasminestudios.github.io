@@ -22,6 +22,34 @@ The latest version of Vimlike is available in AppStore:
 [<img src="/Resources/Download_on_the_Mac_App_Store_Badge_US-UK_RGB_blk_092917.svg">](https://apps.apple.com/app/vimlike/id1584519802)
 
 ## Version History
+### v2.0.5
+*December 2026*
+* Counts: a number before a command repeats it — 5j scrolls five steps, 3x closes three tabs, 3gt goes to the third tab. Settings › Keyboard has the switch. [Keys](/vimlike/docs/keys/#counts)
+* Marks: g m and a letter remembers a place on the page (a capital letter remembers the page too), ' and the letter returns, ' ' goes back to where you jumped from
+* Link labels do more than open: y f copies a link's address, y l its text, y p a paragraph or code block, y i an image's address, g I opens an image, g h hovers, g i picks a text field, and g l opens several links in a row
+* Vimlike works inside frames: scrolling, fields and text selection in an embedded document, labels over the page and all its frames at once, g f and g F to move between them
+* New keys: ^ for the tab used before this one, ]] and [[ for the next and previous page, Ctrl+A and Ctrl+X to step the number in the address, Ctrl+V to pass the next key to the page; i returns to the field you typed in last, and Tab walks the fields
+* Web Unlock, a second pack for every website: copy and select text where a site blocks it, paste into fields that refuse it, open redirect links at their real address, take tracking parameters off links, and optionally keep the right-click menu. Install it in Settings › Websites › All Sites. [Packs for every website](/vimlike/docs/websites/#global)
+* Site pack rules can arrive switched off: the YouTube pack can hide Shorts once you turn the rule on
+* An installed site pack's card in Settings is grouped into Shortcuts, Page Changes and AI Features
+* When Apple's Private Cloud Compute cannot be reached, the bar says so and offers to answer with another provider
+* A new setup guide video for each device; on the Mac, a banner says so when Safari has the extension turned off
+
+### v2.0.4
+*November 2026*
+* Site packs can change the page, not only add keys: YouTube skips ads as they appear and drops ad slots, Google results open the real address, Wikipedia loses its fundraising banners — each a rule with its own switch. [Page rules](/vimlike/docs/websites/#rules)
+* Auto page: the next page loads under the one you are reading. On for Google and Bing results; :autopage turns it on for any site
+* Web Hygiene, a pack for every website: hides "open in app" banners and closes known cookie banners. :rules lists what ran on a page
+* :unlock gives back copying, selecting and the context menu on a site that blocks them, and keeps the choice for that site
+* The Search Bar opens, closes and hands over to the HUD with a smooth animation
+* The toolbar popup follows Dark Mode
+* "/" no longer scrolls the page to its top
+
+### v2.0.3
+*November 2026*
+* << and >> move the tab left and right
+* An AI error that a setting fixes — a missing or wrong API key, the assistant turned off — comes with a button that opens AI Assistant settings
+
 ### v2.0.2
 *November 2026*
 * Command line: press ":" to run Vimlike's commands — Reader, Dark Mode, zoom, dismiss cookie banners, video speed and Picture in Picture, screenshots, QR codes, copy all tabs as links, settings (:set) and more, grouped by what they do, each with its key. [All commands](/vimlike/docs/commands/)
