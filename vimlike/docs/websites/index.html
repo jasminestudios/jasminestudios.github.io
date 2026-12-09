@@ -73,7 +73,7 @@
     <table>
       <tr><th>Card</th><th>What is in it</th></tr>
       <tr><td class="k"><b>Site Pack</b></td><td>Shown only when the catalogue has a pack for this site. Before installing: its name, what it does, how many keys. After: every key with a switch, the keys it hands back to the site, its CSS, Update when a new version is out, Remove. Installing applies at once, no reload.</td></tr>
-      <tr><td class="k"><b>All Sites</b> <span class="new">2.0.4</span></td><td>The <a href="#global">packs for every website</a> and what they did on this page, each rule with a switch, and one switch that keeps them off this site.</td></tr>
+      <tr><td class="k"><b>All Sites</b> <span class="new">2.0.4</span></td><td>The <a href="#global">packs for every website</a> and what they did on this page, each rule with a switch for this site, and one switch that keeps them off this site.</td></tr>
       <tr><td class="k"><b>This Website</b></td><td><b>✦ My shortcuts</b> — what the AI made for you here, each key and style with a ✕, and the two buttons below: <b>Suggest shortcuts</b> and <b>Clean up this page</b>. Under it, the site's switches: Vimlike on/off/auto, start in Normal or Insert, dark mode. <b>Customize</b> turns the website's own settings on for a site that only had a pack.</td></tr>
     </table>
 
@@ -178,8 +178,13 @@
 
     <h2 id="global">Packs for every website <span class="new">2.0.4</span></h2>
     <p>Two packs belong to no site: their rules run on every page. They are in Settings › Websites › <b>All Sites</b> and in
-    the popup's All Sites card, each rule with a switch. A rule switched off there is off everywhere; a website's own settings,
+    the popup's All Sites card, each rule with a switch. A rule switched off in Settings › All Sites is off everywhere; a website's own settings,
     or <code>:rules off</code>, keep these packs off one site; <code>:rules</code> on a page lists what ran there.</p>
+    <p><b>One rule, one site.</b> <span class="new">2.0.5</span> A rule can be set apart for a website: on there although
+    All Sites has it off, so it runs only on that site, or off there although it runs everywhere else. The popup's switches
+    are for the site you are on, and say <i>Only on this site</i> or <i>Off on this site only</i>; <code>:rules</code> and
+    the rule's name does the same from the page; Settings › Websites › the site › <b>Rules for Every Website</b> has
+    Auto, On and Off for each rule. Auto follows All Sites.</p>
     <table>
       <tr><th>Web Hygiene</th><th>Installs itself. Remove it and it stays removed.</th></tr>
       <tr><td class="k">Hide "open in app" banners</td><td>On.</td></tr>

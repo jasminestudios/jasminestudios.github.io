@@ -30,6 +30,7 @@ The latest version of Vimlike is available in AppStore:
 * Vimlike works inside frames: scrolling, fields and text selection in an embedded document, labels over the page and all its frames at once, g f and g F to move between them
 * New keys: ^ for the tab used before this one, ]] and [[ for the next and previous page, Ctrl+A and Ctrl+X to step the number in the address, Ctrl+V to pass the next key to the page; i returns to the field you typed in last, and Tab walks the fields
 * Web Unlock, a second pack for every website: copy and select text where a site blocks it, paste into fields that refuse it, open redirect links at their real address, take tracking parameters off links, and optionally keep the right-click menu. Install it in Settings › Websites › All Sites. [Packs for every website](/vimlike/docs/websites/#global)
+* A rule for every website can be set for one site: on only there, or off only there — in the popup, with :rules, or in the site's settings
 * Site pack rules can arrive switched off: the YouTube pack can hide Shorts once you turn the rule on
 * An installed site pack's card in Settings is grouped into Shortcuts, Page Changes and AI Features
 * When Apple's Private Cloud Compute cannot be reached, the bar says so and offers to answer with another provider
