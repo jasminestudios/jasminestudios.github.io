@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Figures: Company Results** · Last updated: 2026-12-10
+**Figures: Company Results** · Last updated: 2026-12-16
 
 This privacy policy explains what information Figures handles, where it goes,
 and what choices you have. Figures is published by **Jasmine Studios**.
@@ -15,6 +15,7 @@ If anything below is unclear, please contact us at [support@jasminestudios.net](
 * Your documents, questions, answers, notes and settings live **on your device**. Jasmine Studios runs no server for Figures and never receives them.
 * Documents are read, indexed and searched **on your device**. Answers are written by Apple Intelligence on your device by default.
 * **A cloud model is optional.** If you choose one and agree on the consent screen, your question and the passages it needs go **directly from your device** to the provider you chose, using **your own API key**.
+* **Share prices are optional.** If you add your own EODHD key, only ticker symbols (such as 1299.HK) and your key go **directly from your device** to EODHD.
 * The **app** contains **no** analytics, advertising, crash-reporting or tracking SDK. (Our marketing website uses basic Google Analytics — see "Website analytics" below.)
 * We do not sell, share, or resell anything.
 
@@ -86,7 +87,20 @@ includes (such as your IP address), and happen only when you tap.
 
 ---
 
-## 5. Website analytics
+## 5. Share prices (optional)
+
+If you add your own **EODHD** API key in Settings → Share Prices, Figures shows
+a delayed share price for each company in a comparison. When a comparison
+appears, Figures sends the companies' ticker symbols (for example `1299.HK`)
+and your key **directly from your device** to EODHD (eodhd.com). Your documents,
+questions and answers are not sent. Your key is stored in the iOS Keychain and
+never leaves your device except in requests to EODHD. EODHD's own privacy
+policy and terms apply to those requests. Remove the key at any time in
+Settings → Share Prices.
+
+---
+
+## 6. Website analytics
 
 Our marketing website (**jasminestudios.net/figures**) uses **Google
 Analytics** to measure basic, aggregate visit statistics (page views,
@@ -116,6 +130,7 @@ including children.
 ## Your choices
 
 * **Use only the on-device model** — Settings → Answer Model.
+* **Stop share prices** — Settings → Share Prices → Remove Key.
 * **Delete documents** — swipe a document in Library, or Settings → Delete All Documents.
 * **Erase everything** — Settings → Erase Everything removes documents, Memory, golden questions, usage records and saved API keys.
 * **Remove the app** — deleting Figures removes all of its data from your device.

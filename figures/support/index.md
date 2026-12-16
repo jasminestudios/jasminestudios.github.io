@@ -26,8 +26,14 @@ Please include your device model, iOS version and the app version (shown in the 
 ## Comparing companies
 
 * Ask "Compare *A* vs *B*", or name a measure ("Compare A vs B net profit"). Each company needs at least one document whose title contains its name.
+* To compare several companies at once, tap **Compare Companies** above the question field in Ask and pick 2 to 8 companies, or ask "Compare A, B and C". On iPhone each measure is listed company by company; pick a measure under the table to see it as a bar chart.
 * Figures matches measures that companies name differently using its built-in terms (for example ANP and APE sales). You can add your own in **Settings → Memory → Ontology**.
 * If a company's amounts use a different currency, they are converted to US dollars at the annual average (or year-end) rate, with the original amount shown alongside. Amounts written only as "$" are not converted.
+
+## Share prices
+
+* Optional. Go to **Settings → Share Prices** and enter your own API key from [EODHD](https://eodhd.com). A comparison then shows each listed company's delayed share price.
+* Only ticker symbols and your key are sent to EODHD. Free EODHD keys allow about 20 prices a day; each company uses one, and prices are reused for 15 minutes.
 
 ## Answer models
 
