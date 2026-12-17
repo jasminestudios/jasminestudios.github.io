@@ -32,8 +32,8 @@ If anything below is unclear, please contact us at [support@jasminestudios.net](
 
 ## 1. Your diary on your device and in iCloud
 
-Your meals (foods, amounts, calories, protein, carbs, fat, notes and meal
-photos), weights, saved foods, and your profile and goals (sex, birth year,
+Your meals (foods, amounts, calories, protein, carbs, fat, fiber, sugar,
+sodium, notes and meal photos), weights, saved foods, and your profile and goals (sex, birth year,
 height, weight, activity level, daily goal and goal weight) are stored **in
 the app's private storage on your device**.
 
@@ -86,7 +86,7 @@ Provider policies:
 
 If you turn on Apple Health in Settings and allow access, Forkcast:
 
-* **saves** each meal's calories, protein, carbs and fat, and the weights you log;
+* **saves** each meal's calories, protein, carbs, fat, fiber, sugar and sodium, and the weights you log;
 * **reads** your weight, your workouts and their active energy, to show them in Diary and Progress.
 
 Forkcast reads and saves only the types you allow, and you can change this at
