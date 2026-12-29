@@ -3,9 +3,9 @@
 [← Geek Browser](/geek-browser/)
 
 ## Introduction
-Geek Browser is a full-screen browser for iPad that you drive from the keyboard, Vim-style, with an AI agent in the address bar. This page lists the default keys and the commands of version 1.8. Every key can be changed in Settings › Keyboard, a command can have more than one key, and a website can have keys of its own.
+Geek Browser is a full-screen browser for iPad that you drive from the keyboard, Vim-style, with AI that works on the page. This page lists the default keys and the commands of version 2.0. Every key can be changed in Settings › Keyboard, a command can have more than one key, and a website can have keys of its own.
 
-The bar along the bottom of the window shows the keys for the mode you are in; <kbd>?</kbd> or <kbd>⌘/</kbd> hides it.
+The bar along the bottom of the window shows the keys for the mode you are in; <kbd>?</kbd> or <kbd>⌘/</kbd> hides it, and so does the × at its end.
 
   ![Geek Browser](/geek-browser/img/01-link-hints.jpg)
 
@@ -35,8 +35,8 @@ The bar along the bottom of the window shows the keys for the mode you are in; <
 ### Going places
 | Key | What it does |
 |:--|:--|
-| <kbd>⌘L</kbd> | Address bar |
-| <kbd>o</kbd> or <kbd>⌘⇧E</kbd> | Ask the AI agent |
+| <kbd>o</kbd> or <kbd>⌘L</kbd> | Address bar |
+| <kbd>⌘E</kbd> | Ask AI |
 | <kbd>:</kbd> | Command palette |
 | <kbd>⇧H</kbd> or <kbd>b</kbd> / <kbd>⇧L</kbd> | Back / forward |
 | <kbd>r</kbd> or <kbd>⌘R</kbd> | Reload |
@@ -78,29 +78,28 @@ The bar along the bottom of the window shows the keys for the mode you are in; <
 | <kbd>/</kbd> | To a match anywhere on the page |
 | <kbd>o</kbd> | Swap which end of the selection moves |
 | <kbd>y</kbd> | Copy and leave |
-| <kbd>:</kbd> | Hand the selection to the AI agent |
+| <kbd>:</kbd> | Hand the selection to AI |
 | <kbd>esc</kbd> | Leave |
 
   ![Visual mode](/geek-browser/img/10-visual-mode.jpg)
 
 ## AI
-<kbd>o</kbd> turns the address field into a question about the page; <kbd>return</kbd> sends it. A running task shows as one line at the right end of the field, and approvals and answers drop from the field as a sheet. Settings › AI chooses the provider — Apple Intelligence with no key, or your own key for Claude, OpenAI, Gemini or DeepSeek — and whether AI opens in the address bar or in a side panel.
+<kbd>⌘E</kbd> opens a bar where you ask about the page in your own words; <kbd>return</kbd> sends the question. The conversation is in a window at the side of the page. While a task runs the window folds into a small card at the bottom that shows its progress; tap the card to open it again. Settings › AI chooses the provider: Apple Intelligence with no key (iPadOS 27 on a supported iPad), or your own key for Claude, OpenAI, Gemini or DeepSeek. Before anything is sent to a provider for the first time, the app names it and asks.
 
 | Key | What it does |
 |:--|:--|
-| <kbd>return</kbd> | Send the question; on a finished task, open its answer again |
+| <kbd>⌘E</kbd> | Open the bar, or the conversation if this tab has one; with a question typed, move it to the window |
+| <kbd>return</kbd> / <kbd>⇧return</kbd> | Send the question / new line |
 | <kbd>tab</kbd> | Complete a <code>:command</code> |
 | <kbd>@</kbd> | Bring another open tab into the question |
-| <kbd>y</kbd> / <kbd>n</kbd> | Allow / skip what the agent asks approval for |
-| <kbd>c</kbd> / <kbd>r</kbd> | Copy the answer / ask again |
-| <kbd>o</kbd> | Follow up |
-| <kbd>p</kbd> | Pin the conversation to the side panel |
-| <kbd>esc</kbd> | Stop the task, or close the answer |
+| <kbd>return</kbd> on an empty field | Allow what AI asks approval for |
+| <kbd>⌃←</kbd> / <kbd>⌃→</kbd> | Move the window left / right |
+| <kbd>esc</kbd> | Stop the task, or close the window |
 
-  ![AI](/geek-browser/img/06-agent-answer.jpg)
+  ![AI](/geek-browser/img/14-ai-window.jpg)
 
 ## Commands
-<kbd>:</kbd> opens the command palette. It lists every command with its key as you type, and your saved AI commands come first. The same commands work in the AI question field.
+<kbd>:</kbd> opens the command palette. It lists every command with its key as you type, and your saved AI commands come first. The same commands work in the AI window.
 
   ![Commands](/geek-browser/img/02-command-palette.jpg)
 
@@ -144,6 +143,12 @@ The bar along the bottom of the window shows the keys for the mode you are in; <
 
 ## Site packs
 A site pack is one signed file that gives a website its own keys and sometimes hides what gets in the way. Packs come from Vimlike's catalogue, contain no JavaScript, and are verified every time they are used. The button at the right end of the address field shows the pack for the site you are on; <kbd>g</kbd> <kbd>k</kbd> gives a key to something on the page. Settings › Websites holds your own keys, scripts and CSS per site, and imports settings exported from Vimlike.
+
+## Downloads
+Once you have downloaded something, a downloads button appears in the toolbar. It shows how far each file is; from its list you can stop or retry a download, open the file, or show it in the Files app.
+
+## Contact
+Questions, problems and requests: [support@jasminestudios.net](mailto:support@jasminestudios.net). See also the [privacy policy](/geek-browser/privacy).
 
 ---
 <sub>English | [Korean](/kr/geek-browser/help)</sub>

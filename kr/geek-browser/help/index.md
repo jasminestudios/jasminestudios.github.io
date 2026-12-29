@@ -3,9 +3,9 @@
 [← Geek Browser](/geek-browser/)
 
 ## 소개
-Geek Browser는 키보드로 조작하는 아이패드용 전체 화면 브라우저입니다. Vim 방식의 키를 쓰고, 주소 막대 안에 AI 에이전트가 있습니다. 이 페이지는 1.8 버전의 기본 키와 명령을 정리한 것입니다. 모든 키는 설정 › 키보드에서 바꿀 수 있고, 한 명령에 키를 여러 개 줄 수 있으며, 사이트마다 따로 키를 정할 수 있습니다.
+Geek Browser는 키보드로 조작하는 아이패드용 전체 화면 브라우저입니다. Vim 방식의 키를 쓰고, 페이지에서 일하는 AI가 있습니다. 이 페이지는 2.0 버전의 기본 키와 명령을 정리한 것입니다. 모든 키는 설정 › 키보드에서 바꿀 수 있고, 한 명령에 키를 여러 개 줄 수 있으며, 사이트마다 따로 키를 정할 수 있습니다.
 
-창 아래의 도움말 막대가 지금 모드에서 쓸 수 있는 키를 보여 줍니다. <kbd>?</kbd> 또는 <kbd>⌘/</kbd>로 숨깁니다.
+창 아래의 도움말 막대가 지금 모드에서 쓸 수 있는 키를 보여 줍니다. <kbd>?</kbd> 또는 <kbd>⌘/</kbd>, 또는 막대 끝의 × 버튼으로 숨깁니다.
 
   ![Geek Browser](/geek-browser/img/01-link-hints.jpg)
 
@@ -35,8 +35,8 @@ Geek Browser는 키보드로 조작하는 아이패드용 전체 화면 브라�
 ### 이동
 | 키 | 동작 |
 |:--|:--|
-| <kbd>⌘L</kbd> | 주소 막대 |
-| <kbd>o</kbd> 또는 <kbd>⌘⇧E</kbd> | AI 에이전트에게 묻기 |
+| <kbd>o</kbd> 또는 <kbd>⌘L</kbd> | 주소 막대 |
+| <kbd>⌘E</kbd> | AI에게 묻기 |
 | <kbd>:</kbd> | 명령 팔레트 |
 | <kbd>⇧H</kbd> 또는 <kbd>b</kbd> / <kbd>⇧L</kbd> | 뒤로 / 앞으로 |
 | <kbd>r</kbd> 또는 <kbd>⌘R</kbd> | 새로 고침 |
@@ -78,29 +78,28 @@ Geek Browser는 키보드로 조작하는 아이패드용 전체 화면 브라�
 | <kbd>/</kbd> | 페이지 어디든 일치하는 곳으로 |
 | <kbd>o</kbd> | 선택 영역에서 움직이는 쪽 바꾸기 |
 | <kbd>y</kbd> | 복사하고 나가기 |
-| <kbd>:</kbd> | 선택한 글을 AI 에이전트에게 넘기기 |
+| <kbd>:</kbd> | 선택한 글을 AI에게 넘기기 |
 | <kbd>esc</kbd> | 나가기 |
 
   ![Visual mode](/geek-browser/img/10-visual-mode.jpg)
 
 ## AI
-<kbd>o</kbd>를 누르면 주소 칸이 페이지에 대한 질문 칸이 되고, <kbd>return</kbd>으로 보냅니다. 진행 중인 작업은 주소 칸 오른쪽 끝에 한 줄로 보이고, 승인 요청과 답변은 주소 칸 아래로 시트가 내려옵니다. 설정 › AI에서 제공자(키 없이 쓰는 Apple Intelligence, 또는 직접 넣은 키로 Claude, OpenAI, Gemini, DeepSeek)와 AI를 주소 막대에서 열지 사이드 패널에서 열지를 고릅니다.
+<kbd>⌘E</kbd>를 누르면 페이지에 대해 묻는 막대가 열립니다. 궁금한 것을 쓰고 <kbd>return</kbd>으로 보냅니다. 대화는 페이지 옆의 창에 나옵니다. 작업하는 동안에는 창이 아래쪽의 작은 카드로 접혀 진행 상황을 보여 주고, 카드를 누르면 다시 열립니다. 설정 › AI에서 제공자를 고릅니다. 키 없이 쓰는 Apple Intelligence(iPadOS 27, 지원되는 iPad), 또는 직접 넣은 키로 쓰는 Claude, OpenAI, Gemini, DeepSeek입니다. 어떤 제공자에게든 처음 보내기 전에 앱이 그 이름을 알리고 먼저 묻습니다.
 
 | 키 | 동작 |
 |:--|:--|
-| <kbd>return</kbd> | 질문 보내기. 끝난 작업에서는 답변 다시 펼치기 |
+| <kbd>⌘E</kbd> | 막대 열기. 이 탭에 대화가 있으면 그 창 열기. 질문을 쓴 뒤에 누르면 창으로 옮기기 |
+| <kbd>return</kbd> / <kbd>⇧return</kbd> | 질문 보내기 / 줄 바꾸기 |
 | <kbd>tab</kbd> | <code>:명령</code> 자동 완성 |
 | <kbd>@</kbd> | 열려 있는 다른 탭을 질문에 포함 |
-| <kbd>y</kbd> / <kbd>n</kbd> | 에이전트의 승인 요청을 허용 / 건너뛰기 |
-| <kbd>c</kbd> / <kbd>r</kbd> | 답변 복사 / 다시 묻기 |
-| <kbd>o</kbd> | 이어서 묻기 |
-| <kbd>p</kbd> | 대화를 사이드 패널에 고정 |
-| <kbd>esc</kbd> | 작업 중지, 또는 답변 닫기 |
+| 빈 칸에서 <kbd>return</kbd> | AI의 승인 요청을 허용 |
+| <kbd>⌃←</kbd> / <kbd>⌃→</kbd> | 창을 왼쪽 / 오른쪽으로 옮기기 |
+| <kbd>esc</kbd> | 작업 중지, 또는 창 닫기 |
 
-  ![AI](/geek-browser/img/06-agent-answer.jpg)
+  ![AI](/geek-browser/img/14-ai-window.jpg)
 
 ## 명령
-<kbd>:</kbd>가 명령 팔레트를 엽니다. 치는 대로 명령과 그 키를 보여 주고, 저장한 AI 명령이 맨 위에 옵니다. 같은 명령을 AI 질문 칸에서도 쓸 수 있습니다.
+<kbd>:</kbd>가 명령 팔레트를 엽니다. 치는 대로 명령과 그 키를 보여 주고, 저장한 AI 명령이 맨 위에 옵니다. 같은 명령을 AI 창에서도 쓸 수 있습니다.
 
   ![Commands](/geek-browser/img/02-command-palette.jpg)
 
@@ -144,6 +143,12 @@ Geek Browser는 키보드로 조작하는 아이패드용 전체 화면 브라�
 
 ## 사이트 팩
 사이트 팩은 한 웹사이트에 전용 키를 주고, 때로는 방해되는 요소를 숨기는 서명된 파일 하나입니다. 팩은 Vimlike의 카탈로그에서 오고, 자바스크립트를 담지 않으며, 쓸 때마다 서명을 확인합니다. 주소 칸 오른쪽 끝의 버튼이 지금 사이트의 팩을 보여 주고, <kbd>g</kbd> <kbd>k</kbd>로 페이지의 요소 하나에 키를 줍니다. 설정 › 웹사이트에는 사이트별로 직접 정한 키, 스크립트, CSS가 있고, Vimlike에서 내보낸 설정을 가져올 수 있습니다.
+
+## 다운로드
+파일을 하나라도 받으면 도구 막대에 다운로드 버튼이 생깁니다. 버튼이 진행 상황을 보여 주고, 목록에서 다운로드를 멈추거나 다시 시도하고, 받은 파일을 열거나 파일 앱에서 볼 수 있습니다.
+
+## 문의
+질문, 문제, 요청은 [support@jasminestudios.net](mailto:support@jasminestudios.net)으로 보내 주세요. [개인정보 처리방침](/geek-browser/privacy)(영어)도 참고하세요.
 
 ---
 <sub>[English](/geek-browser/help) | Korean</sub>
